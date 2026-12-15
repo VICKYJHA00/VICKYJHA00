@@ -1,216 +1,83 @@
-<!-- ============================================================
-  GitHub Profile README — VICKYJHA00
-  Repo: github.com/VICKYJHA00/VICKYJHA00 (rename this file README.md)
-  Notes:
-  - The snake animation at the bottom needs the "generate-snake"
-    GitHub Action pushing to the "output" branch. If it breaks,
-    just delete that <img> block.
-  - Stats cards are cached by GitHub's CDN; they can take a few
-    minutes to refresh after a push.
-============================================================ -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=120&section=header" width="100%"/>
+# Vicky Jha
 
-<a href="https://github.com/VICKYJHA00">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&width=600&lines=Hey%2C+I'm+Vicky+Jha+%F0%9F%91%8B" alt="Vicky Jha"/>
-</a>
+**Computer Science Undergraduate · Backend Engineering · Problem Solving**
 
-<br/>
+Building a strong foundation in algorithms, software design, operating systems, and backend development.
 
-<a href="https://github.com/VICKYJHA00">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=800&color=8B949E&center=true&vCenter=true&multiline=false&width=620&lines=Backend+Developer+%E2%80%A2+Linux+Enthusiast+%E2%80%A2+Problem+Solver;Node.js+%7C+Express.js+%7C+MongoDB+%7C+REST+APIs;DSA+in+C%2B%2B+%7C+Low-Level+Design+%7C+System+Design" alt="Typing subtitle"/>
-</a>
-
-<br/><br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vickyjhaportfolio.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VICKYJHA00)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vickyjha7)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:work.vickyjha@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Vicky76889/)
-
-<img src="https://komarev.com/ghpvc/?username=VICKYJHA00&style=flat-square&color=58A6FF&label=Profile+Views" alt="visitors"/>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/VICKYJHA00)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Vicky76889/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:work.vickyjha@gmail.com)
 
 </div>
 
 ---
 
-## `$ whoami`
+### About me
 
-```bash
-┌──(vicky㉿dev)-[~]
-└─$ cat about.txt
+I'm a **B.Tech Computer Science student at K.R. Mangalam University (Class of 2028)**, working toward a career in backend software engineering.
 
-  Name       : Vicky Jha
-  Role       : Backend Developer & Linux Enthusiast
-  University : K.R. Mangalam University, Gurugram (B.Tech CSE, 2024–2028)
-  Focus      : Building clean, scalable backend systems
-  OS         : CachyOS / Arch (Niri)
-  Editor     : Neovim / VS Code
-  Terminal   : Kitty + Zsh + Powerlevel10k
-  Status     : Open to internship opportunities 🚀
+- **Problem solving:** 500+ DSA problems practiced; primarily C++.
+- **Backend:** Learning Java, Spring Boot, REST APIs, and database fundamentals.
+- **Computer science:** Interested in OS concepts, low-level design, and how systems behave under the hood.
+- **Environment:** Linux (CachyOS), Git, and Docker.
+- **Goal:** Build well-engineered projects and prepare for software engineering internships.
+
+I value **correctness, maintainability, and clear reasoning** over collecting tools.
+
+### Toolbox
+
+**Languages**
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+**Working with / learning**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+> Badges reflect technologies I've studied or used, **not claims of mastery**.
+
+### Selected work
+
+| Project | What it demonstrates |
+| :--- | :--- |
+| **[Operating Systems Simulator](https://github.com/VICKYJHA00/os-capstone-project)** | Python simulation of CPU scheduling and page replacement, with comparative metrics, visualizations, and tests. |
+| **[Low-Level Design](https://github.com/VICKYJHA00/low-level-design)** | Design pattern experiments, focused on understanding object-oriented trade-offs. |
+| **[DSA in C++](https://github.com/VICKYJHA00/dsa-cpp)** | Organized algorithm and data-structure practice across graphs, dynamic programming, trees, and more. |
+| **[Linux Shell Toolkit](https://github.com/VICKYJHA00/linux-shell-toolkit)** | Shell scripting and command-line exercises. |
+| **[React Fundamentals](https://github.com/VICKYJHA00/react-fundamentals)** | Small exercises covering state, props, effects, routing, and forms. |
+
+### Currently improving
+
+```text
+DSA & problem solving     → strengthen patterns and complexity analysis
+Java & Spring Boot        → build well-structured REST APIs
+SQL & databases           → schema design, queries, transactions
+Linux & Git               → everyday engineering workflow
+Docker & testing          → reproducible services and reliable changes
 ```
 
-> I care about **how systems work under the hood** — APIs, databases, Linux, and clean architecture.
-> When I'm not writing code, I'm reading docs, tweaking my terminal, or grinding DSA.
+### Engineering interests
+
+I enjoy understanding **why an implementation works**, how to test its edge cases, and what trade-offs appear as software grows. My next step is turning these fundamentals into backend applications with meaningful APIs, persistence, tests, and documentation.
 
 ---
-
-## `$ cat current_focus.json`
-
-```json
-{
-  "primary": ["Node.js", "Express.js", "MongoDB", "REST APIs"],
-  "cs_fundamentals": ["DSA in C++", "Low-Level Design", "System Design", "OS Concepts"],
-  "tooling": ["Linux", "Shell Scripting", "Git & GitHub", "Docker"],
-  "learning": ["Spring Boot", "Microservices", "Next.js"],
-  "goal_2026": "Land a strong backend engineering internship"
-}
-```
-
----
-
-## `$ ls -la tech_stack/`
-
-### 💻 Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
-
-### 🗄️ Databases & Cloud
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black)
-
-### 🌐 Frontend
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-### 🐧 Linux & DevOps
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### 🔭 Currently Learning
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-FF6B6B?style=for-the-badge&logo=datastax&logoColor=white)
-![System Design](https://img.shields.io/badge/System_Design-58A6FF?style=for-the-badge&logo=blueprint&logoColor=white)
-
----
-
-## `$ ls -la ~/projects/featured/`
 
 <div align="center">
 
-| Project | Description | Stack |
-|:--------|:------------|:------|
-| ⚙️ **[MERN Stack Backend](https://github.com/VICKYJHA00/mern-stack-backend)** | REST API service with JWT auth, image uploads, and MongoDB data models. | `Node.js` `Express` `MongoDB` `JWT` |
-| 🌐 **[Developer Portfolio](https://github.com/VICKYJHA00/dev-dashboard-showcase)** | My live developer portfolio and dashboard. [→ Live site](https://vickyjhaportfolio.vercel.app) | `React` `TypeScript` `Supabase` |
-| 📊 **[DSA Journey Tracker](https://github.com/VICKYJHA00/dsa-journey-tracker)** | Tracks problems solved, topics covered, and progress over time. [→ Live app](https://dsa-journey-tracker-eta.vercel.app) | `React` `TypeScript` `Supabase` |
-| 🧩 **[Low-Level Design](https://github.com/VICKYJHA00/low-level-design)** | Classic design patterns implemented from scratch in Java. | `Java` `Design Patterns` |
-| 🛒 **[Next.js E-Commerce Store](https://github.com/VICKYJHA00/nextjs-ecommerce-store)** | Full e-commerce web app. | `Next.js` `TypeScript` `React` |
+**Open to software engineering internships and opportunities to collaborate.**
 
-</div>
+[Email me](mailto:work.vickyjha@gmail.com) · [Explore my repositories](https://github.com/VICKYJHA00?tab=repositories)
 
----
-
-## `$ cat open_source_goals.md`
-
-```
-✦ Contribute to Node.js ecosystem projects
-✦ Submit PRs to developer tools I actually use
-✦ Build and open-source backend utility libraries
-✦ Help maintain community-driven projects
-✦ Make backend development more accessible for students
-```
-
----
-
-## `$ git log --stat`
-
-<div align="center">
-
-<a href="https://github.com/VICKYJHA00">
-  <img src="https://github-readme-stats.vercel.app/api?username=VICKYJHA00&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" height="165" alt="GitHub stats"/>
-</a>
-<a href="https://github.com/VICKYJHA00">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VICKYJHA00&layout=compact&hide_border=true&bg_color=0d1117&title_color=58A6FF&text_color=8B949E" height="165" alt="Top languages"/>
-</a>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=VICKYJHA00&hide_border=true&background=0d1117&stroke=21262d&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" height="160" alt="GitHub streak"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VICKYJHA00&bg_color=0d1117&color=58A6FF&line=58A6FF&point=FF6B6B&area=true&area_color=58A6FF&hide_border=true" width="100%" alt="Activity graph"/>
-
-</div>
-
-<!-- Snake animation — requires the generate-snake GitHub Action in this repo pushing to the "output" branch -->
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/VICKYJHA00/VICKYJHA00/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake animation"/>
-
-</div>
-
----
-
-## `$ ssh connect@vicky`
-
-<div align="center">
-
-| Platform | Link |
-|:---------|:-----|
-| 🌐 Portfolio | [vickyjhaportfolio.vercel.app](https://vickyjhaportfolio.vercel.app) |
-| 🐙 GitHub | [github.com/VICKYJHA00](https://github.com/VICKYJHA00) |
-| 💼 LinkedIn | [linkedin.com/in/vickyjha7](https://linkedin.com/in/vickyjha7) |
-| 💻 LeetCode | [leetcode.com/u/Vicky76889](https://leetcode.com/u/Vicky76889/) |
-| 📧 Email | [work.vickyjha@gmail.com](mailto:work.vickyjha@gmail.com) |
-
-</div>
-
-> Open to **backend internships**, **open source collaboration**, and **interesting engineering conversations**.
-
----
-
-## `$ echo $FUN_FACTS`
-
-```bash
-$ uptime
-  → My terminal has more uptime than most people's Windows installs.
-
-$ neofetch --field os
-  → CachyOS. Arch, btw.
-
-$ history | tail -2
-  → wrote a shell script, broke it, fixed it, wrote 3 more.
-  → debugged a REST API at 2am. it was a missing semicolon.
-
-$ cat motto.txt
-  → "First, make it work. Then, make it right. Then, make it fast."
-```
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21262d,50:161b22,100:0d1117&height=100&section=footer" width="100%"/>
-
-**Vicky Jha** · Backend Developer · Linux Enthusiast · Problem Solver
-
-`Built with 🖤 from the terminal` · `© 2026 VICKYJHA00`
+<sub>Learning in public · Building with intention</sub>
 
 </div>
