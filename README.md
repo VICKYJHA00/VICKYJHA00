@@ -1,29 +1,24 @@
-# Hi, I'm Vicky 👋
+# Hi, I'm Vicky Jha 👋
 
-**Computer Science student · Aspiring Backend Engineer**
+**Backend-leaning full-stack developer** · B.Tech CSE at K.R. Mangalam University (2024–2028)
 
-I'm pursuing a B.Tech in Computer Science at **K.R. Mangalam University (2028)**. I enjoy solving problems, understanding how systems work, and building reliable software.
+## 🛠 Tech Stack
 
-- Solved **500+ DSA problems**, primarily in C++.
-- Learning **Java, Spring Boot, SQL, and backend development**.
-- Interested in **low-level design, operating systems, and Linux**.
-- Open to **software engineering internships**.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat)
 
-### Tech
+## 🚀 Projects
 
-**Languages:** C++ · Java · Python · JavaScript · TypeScript  
-**Backend & databases:** Spring Boot (learning) · REST APIs · SQL  
-**Tools:** Linux · Git · Docker
+- **VJCode**: a workspace for managing coding projects
+- **SyncCode**: a real-time collaborative code editor
+- **Smart Auto**: a shared-auto platform for Gurugram
 
-### Projects
+## 📫 Connect
 
-| Project | Description |
-| --- | --- |
-| [OS Simulator](https://github.com/VICKYJHA00/os-capstone-project) | CPU scheduling and virtual memory simulation in Python. |
-| [Low-Level Design](https://github.com/VICKYJHA00/low-level-design) | Hands-on object-oriented design pattern examples. |
-| [DSA in C++](https://github.com/VICKYJHA00/dsa-cpp) | Data structures and algorithm practice. |
-| [Linux Shell Toolkit](https://github.com/VICKYJHA00/linux-shell-toolkit) | Shell scripting exercises and Linux utilities. |
-
-### Connect
-
-[Email](mailto:work.vickyjha@gmail.com) · [LeetCode](https://leetcode.com/u/Vicky76889/) · [GitHub](https://github.com/VICKYJHA00)
+[Portfolio](https://vickyjhaportfolio.vercel.app) · [LinkedIn](https://linkedin.com/in/vickyjha7) · [LeetCode](https://leetcode.com/u/Vicky76889) · [Email](mailto:work.vickyjha@gmail.com)
